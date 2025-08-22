@@ -20,13 +20,13 @@
   },
   "dependencies": {
     "@excalidraw/markdown-to-text": "0.1.2",
-    "mermaid": "10.9.0",
-    "nanoid": "4.0.2"
+    "mermaid": "10.9.4",
+    "nanoid": "5.0.9"
   },
   "devDependencies": {
     "@babel/core": "7.12.0",
     "@excalidraw/eslint-config": "1.0.3",
-    "@excalidraw/excalidraw": "0.17.1-7381-cdf6d3e",
+    "@excalidraw/excalidraw": "0.17.6",
     "@types/mermaid": "9.2.0",
     "@types/react": "18.2.14",
     "@types/react-dom": "18.2.4",
@@ -46,7 +46,7 @@
     "rimraf": "5.0.5",
     "sass": "1.74.1",
     "typescript": "5.2.2",
-    "vite": "5.2.8",
+    "vite": "5.4.19",
     "vitest": "^1.6.0"
   },
   "resolutions": {
